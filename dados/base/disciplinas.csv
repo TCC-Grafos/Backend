@@ -1,0 +1,13 @@
+codigo,nome,carga_horaria,nucleo,periodo_aconselhado,ementa,fonte_ementa
+FIC101,Lógica e Programação,60,basico,1,"Algoritmos; variáveis e tipos; estruturas condicionais e de repetição; funções; recursão; listas em Python.",FICTÍCIO – substituir pelo PPC
+FIC102,Cálculo Diferencial e Integral I,90,basico,1,"Funções; limites; continuidade; derivadas e aplicações; integral indefinida.",FICTÍCIO – substituir pelo PPC
+FIC103,Geometria Analítica,60,basico,1,"Vetores; retas e planos; cônicas.",FICTÍCIO – substituir pelo PPC
+FIC104,Química Geral,60,basico,1,"Estrutura atômica; ligações químicas; estequiometria.",FICTÍCIO – substituir pelo PPC
+FIC201,Algoritmos e Estruturas de Dados,60,diretivo,2,"Complexidade; listas encadeadas; pilhas e filas; árvores; ordenação.",FICTÍCIO – substituir pelo PPC
+FIC202,Cálculo Diferencial e Integral II,90,basico,2,"Técnicas de integração; integrais impróprias; séries; funções de várias variáveis.",FICTÍCIO – substituir pelo PPC
+FIC203,Álgebra Linear,60,basico,2,"Matrizes; sistemas lineares; espaços vetoriais; transformações lineares; autovalores.",FICTÍCIO – substituir pelo PPC
+FIC204,Física I,60,basico,2,"Cinemática; leis de Newton; trabalho e energia; momento linear.",FICTÍCIO – substituir pelo PPC
+FIC301,Programação Orientada a Objetos,60,diretivo,3,"Classes e objetos; herança; polimorfismo; tratamento de exceções.",FICTÍCIO – substituir pelo PPC
+FIC302,Probabilidade e Estatística,60,basico,3,"Estatística descritiva; probabilidade; variáveis aleatórias; inferência.",FICTÍCIO – substituir pelo PPC
+FIC303,Física II,60,basico,3,"Oscilações; ondas; termodinâmica.",FICTÍCIO – substituir pelo PPC
+FIC304,Cálculo Numérico,60,diretivo,3,"Erros; zeros de funções; sistemas lineares; interpolação; integração numérica.",FICTÍCIO – substituir pelo PPC

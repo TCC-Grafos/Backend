@@ -1,0 +1,4 @@
+matricula,nome,codigo_disciplina,periodo_letivo,situacao,nota,frequencia
+2021000001,Pessoa Fictícia A,FIC101,2025.1,APROVADO,8.0,90
+2021000001,Pessoa Fictícia A,FIC201,2025.2,CURSANDO,,
+2021000002,Pessoa Fictícia B,FIC101,2025.1,REPROVADO,4.0,80

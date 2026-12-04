@@ -1,0 +1,13 @@
+id,disciplina_codigo,descricao
+FIC101.repeticao,FIC101,Estruturas de repetição
+FIC101.funcoes,FIC101,Funções e passagem de parâmetros
+FIC101.recursao,FIC101,Recursão
+FIC101.listas,FIC101,Listas em Python
+FIC102.derivadas,FIC102,Derivadas e regras de derivação
+FIC102.integral,FIC102,Integral indefinida
+FIC103.vetores,FIC103,Vetores no plano e no espaço
+FIC201.complexidade,FIC201,Análise de complexidade
+FIC201.arvores,FIC201,Árvores
+FIC202.integracao,FIC202,Técnicas de integração
+FIC203.sistemas,FIC203,Sistemas lineares
+FIC203.matrizes,FIC203,Matrizes e operações

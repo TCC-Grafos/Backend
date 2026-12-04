@@ -1,0 +1,8 @@
+id,rodada,disciplina_cursada,conteudo_faltante,situacao,situacao_detalhe,disciplina_anterior,papel,como_lidou,grupo,topico_id,cobertura_ementa,divergencia,periodo_letivo,coletado_em
+R001,1,FIC201,Recursão,exercicios_atividades,Implementar percurso em árvore na lista 3,FIC101,teria_ajudado,estudo_proprio|internet,G-recursao,FIC101.recursao,coberto,,2025.2,2026-11-13
+R002,1,FIC201,Recursão e funções,provas_avaliacoes,Prova 1 – busca binária recursiva,FIC101,teria_ajudado,monitoria,G-recursao,FIC101.recursao,coberto,,2025.2,2026-11-13
+R003,1,FIC201,Laços e listas,primeiras_aulas,Professor revisou Python nas primeiras aulas,FIC101,ajudou,professor,G-python-basico,FIC101.listas,coberto,,2026.1,2026-11-14
+R004,1,FIC304,Escrever laços em Python para métodos iterativos,exercicios_atividades,Trabalho de método de Newton,FIC101,teria_ajudado,colegas|ia,G-python-basico,FIC101.repeticao,parcial,Turma relatou que a ementa cita laços mas o professor não usou Python,2026.1,2026-11-14
+R005,1,FIC204,Derivada como taxa de variação,exercicios_atividades,Exercícios de cinemática,FIC102,teria_ajudado,estudo_proprio,G-derivada,FIC102.derivadas,coberto,,2025.2,2026-11-14
+R006,1,FIC302,Integral para variáveis contínuas,exercicios_atividades,Lista de distribuições contínuas,FIC202,teria_ajudado,sem_acao,G-integral,,nao_avaliado,,2026.1,2026-11-15
+R007,1,FIC304,Matrizes e eliminação de Gauss,provas_avaliacoes,Prova 2 – sistemas lineares,FIC203,ajudou,,G-sistemas,FIC203.sistemas,coberto,,2026.1,2026-11-15

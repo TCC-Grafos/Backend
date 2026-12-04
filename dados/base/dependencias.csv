@@ -1,0 +1,13 @@
+origem,destino,tipo,peso,fonte,status_validacao,topicos,observacao
+FIC101,FIC201,aconselhada,0.90,ppc,confirmada,FIC101.recursao|FIC101.listas|FIC101.funcoes,Caso citado no documento do TCC
+FIC101,FIC301,aconselhada,0.80,ppc,confirmada,FIC101.funcoes,
+FIC201,FIC301,conceitual,0.40,ementa,proposta,,
+FIC102,FIC202,aconselhada,0.95,ppc,confirmada,FIC102.derivadas|FIC102.integral,
+FIC102,FIC204,conceitual,0.70,ementa,proposta,FIC102.derivadas,
+FIC103,FIC203,aconselhada,0.60,ppc,confirmada,FIC103.vetores,
+FIC103,FIC204,conceitual,0.50,ementa,proposta,FIC103.vetores,
+FIC204,FIC303,aconselhada,0.80,ppc,confirmada,,
+FIC202,FIC303,conceitual,0.50,ementa,proposta,,
+FIC102,FIC302,conceitual,0.50,ementa,proposta,FIC102.integral,
+FIC203,FIC304,aconselhada,0.80,ppc,confirmada,FIC203.sistemas,
+FIC101,FIC304,conceitual,0.60,ementa,proposta,FIC101.repeticao,

@@ -1,0 +1,399 @@
+{
+  "versao_formato": "2.0",
+  "modo": "revisao",
+  "nodes": [
+    {
+      "data": {
+        "id": "FIC101",
+        "label": "Lógica e Programação",
+        "nucleo": "basico",
+        "periodo_aconselhado": 1,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC102",
+        "label": "Cálculo Diferencial e Integral I",
+        "nucleo": "basico",
+        "periodo_aconselhado": 1,
+        "carga_horaria": 90,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC103",
+        "label": "Geometria Analítica",
+        "nucleo": "basico",
+        "periodo_aconselhado": 1,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC104",
+        "label": "Química Geral",
+        "nucleo": "basico",
+        "periodo_aconselhado": 1,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC201",
+        "label": "Algoritmos e Estruturas de Dados",
+        "nucleo": "diretivo",
+        "periodo_aconselhado": 2,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC202",
+        "label": "Cálculo Diferencial e Integral II",
+        "nucleo": "basico",
+        "periodo_aconselhado": 2,
+        "carga_horaria": 90,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC203",
+        "label": "Álgebra Linear",
+        "nucleo": "basico",
+        "periodo_aconselhado": 2,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC204",
+        "label": "Física I",
+        "nucleo": "basico",
+        "periodo_aconselhado": 2,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC301",
+        "label": "Programação Orientada a Objetos",
+        "nucleo": "diretivo",
+        "periodo_aconselhado": 3,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC302",
+        "label": "Probabilidade e Estatística",
+        "nucleo": "basico",
+        "periodo_aconselhado": 3,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC303",
+        "label": "Física II",
+        "nucleo": "basico",
+        "periodo_aconselhado": 3,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    },
+    {
+      "data": {
+        "id": "FIC304",
+        "label": "Cálculo Numérico",
+        "nucleo": "diretivo",
+        "periodo_aconselhado": 3,
+        "carga_horaria": 60,
+        "ativo": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "data": {
+        "id": "FIC101->FIC201:aconselhada",
+        "db_id": null,
+        "source": "FIC101",
+        "target": "FIC201",
+        "tipo": "aconselhada",
+        "peso": 0.9,
+        "status_validacao": "confirmada",
+        "ativa": true,
+        "influencia_calculos": true,
+        "origem_relacao": {
+          "fonte": "ppc",
+          "topicos": [
+            "FIC101.recursao",
+            "FIC101.listas",
+            "FIC101.funcoes"
+          ],
+          "observacao": "Caso citado no documento do TCC",
+          "relatos": [
+            "R001",
+            "R002",
+            "R003"
+          ],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC101->FIC301:aconselhada",
+        "db_id": null,
+        "source": "FIC101",
+        "target": "FIC301",
+        "tipo": "aconselhada",
+        "peso": 0.8,
+        "status_validacao": "confirmada",
+        "ativa": true,
+        "influencia_calculos": true,
+        "origem_relacao": {
+          "fonte": "ppc",
+          "topicos": [
+            "FIC101.funcoes"
+          ],
+          "observacao": null,
+          "relatos": [],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC201->FIC301:conceitual",
+        "db_id": null,
+        "source": "FIC201",
+        "target": "FIC301",
+        "tipo": "conceitual",
+        "peso": 0.4,
+        "status_validacao": "proposta",
+        "ativa": true,
+        "influencia_calculos": false,
+        "origem_relacao": {
+          "fonte": "ementa",
+          "topicos": [],
+          "observacao": null,
+          "relatos": [],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC102->FIC202:aconselhada",
+        "db_id": null,
+        "source": "FIC102",
+        "target": "FIC202",
+        "tipo": "aconselhada",
+        "peso": 0.95,
+        "status_validacao": "confirmada",
+        "ativa": true,
+        "influencia_calculos": true,
+        "origem_relacao": {
+          "fonte": "ppc",
+          "topicos": [
+            "FIC102.derivadas",
+            "FIC102.integral"
+          ],
+          "observacao": null,
+          "relatos": [],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC102->FIC204:conceitual",
+        "db_id": null,
+        "source": "FIC102",
+        "target": "FIC204",
+        "tipo": "conceitual",
+        "peso": 0.7,
+        "status_validacao": "proposta",
+        "ativa": true,
+        "influencia_calculos": false,
+        "origem_relacao": {
+          "fonte": "ementa",
+          "topicos": [
+            "FIC102.derivadas"
+          ],
+          "observacao": null,
+          "relatos": [
+            "R005"
+          ],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC103->FIC203:aconselhada",
+        "db_id": null,
+        "source": "FIC103",
+        "target": "FIC203",
+        "tipo": "aconselhada",
+        "peso": 0.6,
+        "status_validacao": "confirmada",
+        "ativa": true,
+        "influencia_calculos": true,
+        "origem_relacao": {
+          "fonte": "ppc",
+          "topicos": [
+            "FIC103.vetores"
+          ],
+          "observacao": null,
+          "relatos": [],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC103->FIC204:conceitual",
+        "db_id": null,
+        "source": "FIC103",
+        "target": "FIC204",
+        "tipo": "conceitual",
+        "peso": 0.5,
+        "status_validacao": "proposta",
+        "ativa": true,
+        "influencia_calculos": false,
+        "origem_relacao": {
+          "fonte": "ementa",
+          "topicos": [
+            "FIC103.vetores"
+          ],
+          "observacao": null,
+          "relatos": [],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC204->FIC303:aconselhada",
+        "db_id": null,
+        "source": "FIC204",
+        "target": "FIC303",
+        "tipo": "aconselhada",
+        "peso": 0.8,
+        "status_validacao": "confirmada",
+        "ativa": true,
+        "influencia_calculos": true,
+        "origem_relacao": {
+          "fonte": "ppc",
+          "topicos": [],
+          "observacao": null,
+          "relatos": [],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC202->FIC303:conceitual",
+        "db_id": null,
+        "source": "FIC202",
+        "target": "FIC303",
+        "tipo": "conceitual",
+        "peso": 0.5,
+        "status_validacao": "proposta",
+        "ativa": true,
+        "influencia_calculos": false,
+        "origem_relacao": {
+          "fonte": "ementa",
+          "topicos": [],
+          "observacao": null,
+          "relatos": [],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC102->FIC302:conceitual",
+        "db_id": null,
+        "source": "FIC102",
+        "target": "FIC302",
+        "tipo": "conceitual",
+        "peso": 0.5,
+        "status_validacao": "proposta",
+        "ativa": true,
+        "influencia_calculos": false,
+        "origem_relacao": {
+          "fonte": "ementa",
+          "topicos": [
+            "FIC102.integral"
+          ],
+          "observacao": null,
+          "relatos": [],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC203->FIC304:aconselhada",
+        "db_id": null,
+        "source": "FIC203",
+        "target": "FIC304",
+        "tipo": "aconselhada",
+        "peso": 0.8,
+        "status_validacao": "confirmada",
+        "ativa": true,
+        "influencia_calculos": true,
+        "origem_relacao": {
+          "fonte": "ppc",
+          "topicos": [
+            "FIC203.sistemas"
+          ],
+          "observacao": null,
+          "relatos": [
+            "R007"
+          ],
+          "ajuste_docente": null
+        }
+      }
+    },
+    {
+      "data": {
+        "id": "FIC101->FIC304:conceitual",
+        "db_id": null,
+        "source": "FIC101",
+        "target": "FIC304",
+        "tipo": "conceitual",
+        "peso": 0.6,
+        "status_validacao": "proposta",
+        "ativa": true,
+        "influencia_calculos": false,
+        "origem_relacao": {
+          "fonte": "ementa",
+          "topicos": [
+            "FIC101.repeticao"
+          ],
+          "observacao": null,
+          "relatos": [
+            "R004"
+          ],
+          "ajuste_docente": null
+        }
+      }
+    }
+  ]
+}

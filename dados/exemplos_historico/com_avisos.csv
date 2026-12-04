@@ -1,0 +1,6 @@
+id_discente,codigo_disciplina,periodo_letivo,situacao,nota,frequencia,observacao
+D11aa22bb33cc,FIC101,2025.1,APROVADO,,90,coluna extra
+D11aa22bb33cc,FIC101,2025.2,APROVADO,8.0,90,
+D11aa22bb33cc,FIC102,2025.1,TRANCADO,5.0,,
+D11aa22bb33cc,FIC103,2025.1,REPROVADO_FALTA,6.0,90,
+D11aa22bb33cc,XYZ123,2025.1,APROVADO,7.0,80,
